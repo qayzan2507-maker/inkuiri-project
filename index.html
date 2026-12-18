@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inquiry Kolaboratif | Kelompok 8</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">ECO<span>INQUIRY.</span></div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#tentang">Tentang</a>
+            <a href="#materi">Materi</a>
+        </nav>
+        <button class="edit-btn" id="editBtn" onclick="toggleEdit()">
+            ✏️ Edit Materi
+        </button>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="tag">PROJECT INQUIRY KOLABORATIF</span>
+            <h1>Peduli Sampah,<br><span>Selamatkan Bumi.</span></h1>
+            <p>
+                Belajar, berkolaborasi, dan berinovasi untuk menciptakan
+                lingkungan yang lebih bersih melalui pengelolaan sampah.
+            </p>
+            <a href="#materi" class="main-btn">Jelajahi Materi →</a>
+        </div>
+
+        <div class="hero-image">
+            <div class="image-circle">
+                <span>🌱</span>
+            </div>
+            <div class="floating-card">♻️ Go Green!</div>
+        </div>
+    </section>
+
+    <!-- IDENTITAS KELOMPOK -->
+    <section class="group-section">
+        <div class="section-heading">
+            <span class="tag">OUR TEAM</span>
+            <h2>Perkenalan Kelompok</h2>
+            <p>Mengenal tim di balik proyek Inquiry Kolaboratif.</p>
+        </div>
+
+        <div class="group-card">
+            <div class="group-number">
+                <span>KELOMPOK</span>
+                <h1>08</h1>
+                <p>PPLG 10-3</p>
+            </div>
+
+            <div class="members">
+                <h3>Anggota Kelompok</h3>
+
+                <div class="member">
+                    <span>01</span>
+                    <p>Qayzan Radhitya</p>
+                </div>
+
+                <div class="member">
+                    <span>02</span>
+                    <p>Rafa Reisya</p>
+                </div>
+
+                <div class="member">
+                    <span>03</span>
+                    <p>Raysha Putri</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TENTANG INQUIRY -->
+    <section class="about-section" id="tentang">
+        <div class="section-heading">
+            <span class="tag">ABOUT THE PROJECT</span>
+            <h2>Apa Itu Inquiry Kolaboratif?</h2>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-card">
+                <div class="about-icon">🔍</div>
+                <h3>Pengertian</h3>
+                <p class="editable">
+                    Inquiry kolaboratif adalah metode pembelajaran yang
+                    mengajak peserta didik untuk mencari, menemukan,
+                    menyelidiki, dan memahami suatu permasalahan secara
+                    bersama-sama. Dalam kegiatan ini, setiap anggota
+                    kelompok bekerja sama untuk mengumpulkan informasi,
+                    bertukar pendapat, dan menemukan solusi berdasarkan
+                    hasil penyelidikan.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <div class="about-icon">🤝</div>
+                <h3>Penjelasan</h3>
+                <p class="editable">
+                    Dalam proyek ini, kami mengangkat permasalahan sampah
+                    yang sering ditemukan di lingkungan sekitar. Kami
+                    mempelajari pengelolaan sampah melalui dua belas mata
+                    pelajaran. Setiap mata pelajaran memberikan sudut
+                    pandang yang berbeda sehingga kami dapat memahami
+                    permasalahan sampah secara lebih luas dan mencari
+                    solusi yang dapat diterapkan dalam kehidupan sehari-hari.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MATERI -->
+    <section class="subject-section" id="materi">
+        <div class="section-heading">
+            <span class="tag">LEARNING MATERIALS</span>
+            <h2>Materi Pengelolaan Sampah</h2>
+            <p>Pilih mata pelajaran untuk melihat pembahasannya.</p>
+        </div>
+
+        <div class="subject-layout">
+
+            <!-- MENU MATA PELAJARAN -->
+            <div class="subject-menu">
+                <button class="subject-btn active" onclick="showMaterial('sejarah', this)">
+                    <span>📜</span> Sejarah
+                    <span class="arrow">→</span>
+                </button>
+
+                <button class="subject-btn" onclick="showMaterial('pancasila', this)">
+                    <span>🇮🇩</span> Pendidikan Pancasila
+                    <span class="arrow">→</span>
+                </button>
+
+                <button class="subject-btn" onclick="showMaterial('bahasa-indonesia', this)">
+                    <span>📖</span> Bahasa Indonesia
+                    <span class="arrow">→</span>
+                </button>
+
+                <button class="subject-btn" onclick="showMaterial('pjok', this)">
+                    <span>⚽</span> PJOK
+                    <span class="arrow">→</span>
+                </button>
+
+                <button class="subject-btn" onclick="showMaterial('informatika', this)">
+                    <span>💻</span> Informatika
+                    <span class="arrow">→</span>
+                </button>
+
+                <button class="subject-btn" onclick="showMaterial('paibp', this)">
+                    <span>🕌</span> PAIBP
+                    <span class="arrow">→</span>
+                </button>
+
+                <button class="subject-btn" onclick="showMaterial('matematika', this)">
+                    <span>📊</span> Matematika
+                    <span class="arrow">→</span>
+                </button>
+
+                <button class="subject-btn" onclick="showMaterial('inggris', this)">
+                    <span>🌎</span> Bahasa Inggris
+                    <span class="arrow">→</span>
+                </button>
+
+                <button class="subject-btn" onclick="showMaterial('kecerdasan-artifisial', this)">
+                    <span>🤖</span> Kecerdasan Artifisial
+                    <span class="arrow">→</span>
+                </button>
+
+                <button class="subject-btn" onclick="showMaterial('sunda', this)">
+                    <span>🌾</span> Bahasa Sunda
+                    <span class="arrow">→</span>
+                </button>
+
+                <button class="subject-btn" onclick="showMaterial('produktif', this)">
+                    <span>💡</span> Produktif
+                    <span class="arrow">→</span>
+                </button>
+
+                <button class="subject-btn" onclick="showMaterial('pipas', this)">
+                    <span>🌍</span> PIPAS
+                    <span class="arrow">→</span>
+                </button>
+            </div>
+
+            <!-- KONTEN MATERI -->
+            <div class="material-content">
+
+                <article class="material active" id="sejarah">
+                    <span class="material-label">MATA PELAJARAN 01</span>
+                    <h2>📜 Sejarah</h2>
+                    <h3>Sejarah Pengelolaan Sampah di Indonesia</h3>
+                    <p class="editable">
+                        Sejak dahulu, masyarakat Indonesia telah memiliki
+                        kebiasaan memanfaatkan kembali barang-barang yang
+                        masih bisa digunakan. Pada masa lalu, sampah rumah
+                        tangga umumnya berasal dari bahan alami sehingga
+                        lebih mudah terurai oleh lingkungan.
+                    </p>
+                    <p class="editable">
+                        Seiring perkembangan zaman, pertumbuhan penduduk,
+                        industri, dan penggunaan plastik menyebabkan
+                        jumlah sampah semakin meningkat. Permasalahan ini
+                        mendorong pemerintah dan masyarakat untuk
+                        mengembangkan sistem pengelolaan sampah yang lebih
+                        baik, seperti program 3R (Reduce, Reuse, Recycle).
+                    </p>
+                    <h3>Hubungan dengan Kehidupan Sekarang</h3>
+                    <p class="editable">
+                        Dari sejarah tersebut, kita dapat belajar bahwa
+                        kebiasaan manusia memengaruhi kondisi lingkungan.
+                        Oleh karena itu, kita perlu membangun kebiasaan
+                        mengurangi sampah dan menjaga kebersihan sejak dini.
+                    </p>
+                </article>
+
+                <article class="material" id="pancasila">
+                    <span class="material-label">MATA PELAJARAN 02</span>
+                    <h2>🇮🇩 Pendidikan Pancasila</h2>
+                    <h3>Pengelolaan Sampah sebagai Bentuk Pengamalan Pancasila</h3>
+                    <p class="editable">
+                        Menjaga kebersihan lingkungan merupakan salah satu
+                        bentuk tanggung jawab warga negara. Kegiatan
+                        membersihkan lingkungan dan membuang sampah pada
+                        tempatnya mencerminkan nilai-nilai Pancasila.
+                    </p>
+                    <p class="editable">
+                        Sila kedua mengajarkan kita untuk memiliki sikap
+                        peduli terhadap sesama dan lingkungan. Sila ketiga
+                        mengajarkan persatuan melalui kerja sama dalam
+                        menjaga kebersihan. Sila kelima mengajarkan
+                        pentingnya keadilan, termasuk hak setiap orang
+                        untuk mendapatkan lingkungan yang bersih dan sehat.
+                    </p>
+                    <h3>Contoh Penerapan</h3>
+                    <p class="editable">
+                        Melaksanakan kerja bakti, mengikuti kegiatan
+                        pemilahan sampah, tidak membuang sampah sembarangan,
+                        serta mengajak masyarakat menjaga kebersihan.
+                    </p>
+                </article>
+
+                <article class="material" id="bahasa-indonesia">
+                    <span class="material-label">MATA PELAJARAN 03</span>
+                    <h2>📖 Bahasa Indonesia</h2>
+                    <h3>Menulis Informasi tentang Pengelolaan Sampah</h3>
+                    <p class="editable">
+                        Bahasa Indonesia digunakan untuk menyampaikan informasi
+                        mengenai pengelolaan sampah secara jelas, runtut, dan
+                        mudah dipahami. Informasi dapat disampaikan melalui
+                        laporan pengamatan, poster, artikel, maupun laporan
+                        kegiatan kerja bakti.
+                    </p>
+                    <h3>Ajakan Menjaga Kebersihan</h3>
+                    <p class="editable">
+                        Pemilahan sampah membantu mengurangi pencemaran
+                        lingkungan dan memudahkan proses daur ulang. Semua
+                        warga dapat berperan aktif dengan membuang sampah pada
+                        tempatnya serta mengurangi penggunaan plastik sekali pakai.
+                    </p>
+                    <div class="formula">
+                        "Mari kelola sampah dengan bijak untuk lingkungan yang sehat!"
+                    </div>
+                </article>
+
+                <article class="material" id="paibp">
+                    <span class="material-label">MATA PELAJARAN 06</span>
+                    <h2>🕌 PAIBP</h2>
+                    <h3>Kebersihan Sebagian dari Iman</h3>
+                    <p class="editable">
+                        Dalam ajaran Islam, kebersihan merupakan hal yang
+                        sangat penting. Allah SWT mencintai orang-orang
+                        yang menjaga kebersihan dan kesucian. Oleh karena
+                        itu, menjaga lingkungan dari sampah merupakan
+                        salah satu bentuk rasa syukur atas nikmat alam
+                        yang diberikan oleh Allah SWT.
+                    </p>
+                    <p class="editable">
+                        Membuang sampah sembarangan dapat merugikan orang
+                        lain dan merusak lingkungan. Sebagai umat Islam,
+                        kita harus menghindari perilaku yang membawa
+                        kerusakan di bumi serta menjaga kebersihan sebagai
+                        bagian dari tanggung jawab manusia.
+                    </p>
+                    <h3>Contoh Penerapan</h3>
+                    <p class="editable">
+                        Membuang sampah pada tempatnya, menjaga kebersihan
+                        tempat ibadah, melakukan kerja bakti, dan tidak
+                        merusak lingkungan.
+                    </p>
+                </article>
+
+                <article class="material" id="matematika">
+                    <span class="material-label">MATA PELAJARAN 07</span>
+                    <h2>📊 Matematika</h2>
+                    <h3>Menghitung Jumlah dan Volume Sampah</h3>
+                    <p class="editable">
+                        Matematika dapat digunakan untuk menghitung jumlah,
+                        berat, persentase, dan volume sampah yang dihasilkan.
+                        Data tersebut membantu kita mengetahui seberapa
+                        besar permasalahan sampah di suatu lingkungan.
+                    </p>
+                    <p class="editable">
+                        Contohnya, jika sebuah kelas menghasilkan 4 kg
+                        sampah setiap hari, maka dalam 5 hari jumlah
+                        sampahnya adalah:
+                    </p>
+                    <div class="formula">
+                        4 kg × 5 hari = 20 kg
+                    </div>
+                    <p class="editable">
+                        Jadi, jumlah sampah yang dihasilkan selama lima
+                        hari adalah 20 kg. Dengan perhitungan tersebut,
+                        kita dapat merencanakan pengurangan sampah secara
+                        lebih efektif.
+                    </p>
+                    <h3>Penerapan</h3>
+                    <p class="editable">
+                        Membuat tabel pengamatan sampah, menghitung
+                        persentase sampah organik dan anorganik, serta
+                        membuat diagram hasil pengamatan.
+                    </p>
+                </article>
+
+                <article class="material" id="inggris">
+                    <span class="material-label">MATA PELAJARAN 08</span>
+                    <h2>🌎 Bahasa Inggris</h2>
+                    <h3>Waste Management</h3>
+                    <p class="editable">
+                        Waste management is the process of collecting,
+                        separating, recycling, and disposing of waste
+                        properly. It is important to keep our environment
+                        clean, healthy, and safe.
+                    </p>
+                    <h3>Types of Waste</h3>
+                    <p class="editable">
+                        1. Organic waste: food scraps, leaves, and fruit peels.
+                        <br>
+                        2. Inorganic waste: plastic bottles, cans, and glass.
+                        <br>
+                        3. Hazardous waste: batteries and certain chemical waste.
+                    </p>
+                    <h3>Ways to Reduce Waste</h3>
+                    <p class="editable">
+                        We can reduce waste by using reusable bags,
+                        recycling plastic bottles, separating organic
+                        and inorganic waste, and avoiding single-use plastics.
+                    </p>
+                    <div class="formula">
+                        "Keep Our Environment Clean!"
+                    </div>
+                </article>
+
+                <article class="material" id="informatika">
+                    <span class="material-label">MATA PELAJARAN 05</span>
+                    <h2>💻 Informatika</h2>
+                    <h3>Teknologi Digital untuk Pengelolaan Sampah</h3>
+                    <p class="editable">
+                        Informatika dapat membantu menyelesaikan masalah
+                        sampah melalui pemanfaatan teknologi digital.
+                        Dengan teknologi, masyarakat dapat memperoleh
+                        informasi mengenai pemilahan sampah dan cara
+                        pengelolaannya.
+                    </p>
+                    <p class="editable">
+                        Contohnya adalah pembuatan website edukasi sampah,
+                        aplikasi pencatatan jumlah sampah, sistem informasi
+                        bank sampah, dan penggunaan sensor pada tempat
+                        sampah pintar.
+                    </p>
+                    <h3>Hubungan dengan PPLG</h3>
+                    <p class="editable">
+                        Sebagai siswa jurusan Pengembangan Perangkat Lunak
+                        dan Gim (PPLG), kita dapat membuat website yang
+                        memberikan edukasi mengenai jenis sampah, cara
+                        memilah sampah, dan informasi tempat daur ulang.
+                    </p>
+                </article>
+
+                <article class="material" id="pjok">
+                    <span class="material-label">MATA PELAJARAN 04</span>
+                    <h2>⚽ PJOK</h2>
+                    <h3>Lingkungan Bersih untuk Kesehatan Jasmani</h3>
+                    <p class="editable">
+                        Kebersihan lingkungan memiliki hubungan erat
+                        dengan kesehatan tubuh. Sampah yang menumpuk
+                        dapat menjadi tempat berkembang biaknya
+                        mikroorganisme dan hewan pembawa penyakit.
+                    </p>
+                    <p class="editable">
+                        Lingkungan yang kotor juga dapat menyebabkan
+                        pencemaran udara dan air sehingga mengganggu
+                        kesehatan manusia. Oleh sebab itu, menjaga
+                        kebersihan merupakan salah satu cara untuk
+                        menerapkan pola hidup sehat.
+                    </p>
+                    <h3>Contoh Penerapan</h3>
+                    <p class="editable">
+                        Melakukan kegiatan olahraga di lingkungan yang
+                        bersih, kerja bakti sebelum kegiatan olahraga,
+                        membuang sampah pada tempatnya, dan menjaga
+                        kebersihan fasilitas olahraga.
+                    </p>
+                </article>
+
+                <article class="material" id="produktif">
+                    <span class="material-label">MATA PELAJARAN 11</span>
+                    <h2>💡 Produktif</h2>
+                    <h3>Mengubah Sampah Menjadi Produk Bernilai Ekonomi</h3>
+                    <p class="editable">
+                        Sampah tidak selalu menjadi barang yang tidak
+                        berguna. Dengan kreativitas dan inovasi, beberapa
+                        jenis sampah dapat diolah menjadi produk yang
+                        memiliki nilai jual.
+                    </p>
+                    <p class="editable">
+                        Contohnya adalah botol plastik yang diubah menjadi
+                        pot tanaman, kardus bekas menjadi tempat
+                        penyimpanan, dan kain perca menjadi kerajinan
+                        tangan.
+                    </p>
+                    <h3>Peluang Usaha</h3>
+                    <p class="editable">
+                        Produk hasil daur ulang dapat dipasarkan melalui
+                        media sosial maupun bazar sekolah. Sebelum
+                        memulai usaha, kita perlu menentukan produk,
+                        menghitung modal, menetapkan harga jual, dan
+                        melakukan promosi.
+                    </p>
+                </article>
+
+                <article class="material" id="kecerdasan-artifisial">
+                    <span class="material-label">MATA PELAJARAN 09</span>
+                    <h2>🤖 Kecerdasan Artifisial</h2>
+                    <h3>Pemanfaatan AI untuk Pengelolaan Sampah</h3>
+                    <p class="editable">
+                        Kecerdasan artifisial dapat digunakan untuk mengenali
+                        jenis sampah melalui gambar, membantu pemilahan
+                        otomatis, dan memprediksi jumlah sampah berdasarkan
+                        data pengamatan. Teknologi ini dapat meningkatkan
+                        efisiensi pengelolaan sampah.
+                    </p>
+                    <h3>Penerapan yang Bertanggung Jawab</h3>
+                    <p class="editable">
+                        Penggunaan kecerdasan artifisial tetap memerlukan
+                        pengawasan manusia agar hasilnya akurat dan tidak
+                        menimbulkan dampak negatif. Data yang digunakan juga
+                        perlu dijaga dengan tetap menghormati privasi.
+                    </p>
+                </article>
+
+                <article class="material" id="sunda">
+                    <span class="material-label">MATA PELAJARAN 10</span>
+                    <h2>🌾 Bahasa Sunda</h2>
+                    <h3>Ngajaga Kabersihan Lingkungan</h3>
+                    <p class="editable">
+                        Kabersihan lingkungan téh penting pisan pikeun
+                        kaséhatan urang sadayana. Urang kudu miceun runtah
+                        kana tempatna, misahkeun runtah organik jeung
+                        anorganik, sarta henteu miceun runtah ka walungan.
+                    </p>
+                    <p class="editable">
+                        Lamun lingkungan beresih, hirup bakal leuwih
+                        séhat jeung nyaman. Ku kituna, urang kudu silih
+                        ajak pikeun ngajaga kabersihan lingkungan.
+                    </p>
+                    <h3>Contoh Kalimah Ajakan</h3>
+                    <div class="formula">
+                        "Hayu urang babarengan ngajaga kabersihan
+                        lingkungan!"
+                    </div>
+                    <p class="editable">
+                        Artinya: Mari kita bersama-sama menjaga
+                        kebersihan lingkungan!
+                    </p>
+                </article>
+
+                <article class="material" id="pipas">
+                    <span class="material-label">MATA PELAJARAN 12</span>
+                    <h2>🌍 PIPAS</h2>
+                    <h3>Pengaruh Sampah terhadap Lingkungan Hidup</h3>
+                    <p class="editable">
+                        PIPAS membahas hubungan manusia dengan lingkungan
+                        melalui konsep ekosistem, pencemaran, dan upaya
+                        pelestarian. Pengelolaan sampah yang buruk dapat
+                        mencemari tanah, air, dan udara serta mengganggu
+                        kehidupan makhluk hidup.
+                    </p>
+                    <h3>Upaya Pengendalian</h3>
+                    <p class="editable">
+                        Prinsip 3R—Reduce, Reuse, dan Recycle—dapat digunakan
+                        untuk mengurangi pencemaran. Pemilahan sampah,
+                        pengomposan sampah organik, dan daur ulang sampah
+                        anorganik merupakan langkah penting dalam menjaga
+                        kelestarian lingkungan.
+                    </p>
+                </article>
+
+                <!-- TOMBOL SIMPAN -->
+                <div class="save-area">
+                    <button class="save-btn" onclick="saveChanges()">
+                        💾 Simpan Perubahan
+                    </button>
+                    <p id="saveStatus">Materi dapat diedit sesuai kebutuhan.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>ECO<span>INQUIRY.</span></h2>
+        <p>Kelompok 8 | PPLG 10-3</p>
+        <p class="footer-text">
+            Bersama kita jaga bumi, mulai dari hal kecil.
+        </p>
+        <p class="copyright">© 2026 Inquiry Kolaboratif. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        // MEMBUKA MATERI
+        function showMaterial(id, button) {
+            document.querySelectorAll('.material').forEach(item => {
+                item.classList.remove('active');
+            });
+
+            document.querySelectorAll('.subject-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+
+            document.getElementById(id).classList.add('active');
+            button.classList.add('active');
+        }
+
+        // MODE EDIT
+        let editMode = false;
+
+        function toggleEdit() {
+            editMode = !editMode;
+
+            document.querySelectorAll('.editable').forEach(item => {
+                item.contentEditable = editMode;
+                item.classList.toggle('editing', editMode);
+            });
+
+            const button = document.getElementById('editBtn');
+
+            button.innerHTML = editMode
+                ? '✖ Selesai Edit'
+                : '✏️ Edit Materi';
+
+            document.getElementById('saveStatus').textContent =
+                editMode
+                ? 'Mode edit aktif. Klik bagian teks untuk mengubahnya.'
+                : 'Mode edit dinonaktifkan.';
+        }
+
+        // SIMPAN PERUBAHAN
+        function saveChanges() {
+            const data = {};
+
+            document.querySelectorAll('.editable').forEach((item, index) => {
+                data[index] = item.innerHTML;
+            });
+
+            localStorage.setItem(
+                'inquiryKelompok8',
+                JSON.stringify(data)
+            );
+
+            document.getElementById('saveStatus').textContent =
+                '✓ Perubahan berhasil disimpan di browser ini!';
+
+            if (editMode) {
+                toggleEdit();
+            }
+        }
+
+        // MEMUAT DATA YANG SUDAH DISIMPAN
+        window.addEventListener('DOMContentLoaded', function() {
+            const savedData = localStorage.getItem('inquiryKelompok8');
+
+            if (savedData) {
+                const data = JSON.parse(savedData);
+
+                document.querySelectorAll('.editable').forEach((item, index) => {
+                    if (data[index] !== undefined) {
+                        item.innerHTML = data[index];
+                    }
+                });
+
+                document.getElementById('saveStatus').textContent =
+                    'Materi terakhir berhasil dimuat.';
+            }
+        });
+    </script>
+
+</body>
+</html>
